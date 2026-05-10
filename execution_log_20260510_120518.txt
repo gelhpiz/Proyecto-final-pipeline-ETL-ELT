@@ -1,0 +1,37 @@
+Descargando https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet -> bronze/nyc_taxi/yellow_tripdata\year=2024\month=01\yellow_tripdata_2024-01.parquet
+Descarga completada.
+16:05:30  Running with dbt=1.11.9
+16:05:31  [WARNING]: Deprecated functionality
+The `calogica/dbt_expectations` package is deprecated in favor of
+`metaplane/dbt_expectations`. Please update your `packages.yml` configuration to
+use `metaplane/dbt_expectations` instead.
+16:05:31  Updating lock file in file path: I:\final_project_nyc_taxi\transformation\dbt_project/package-lock.yml
+16:05:31  Installing dbt-labs/dbt_utils
+16:05:32  Installed from version 1.1.1
+16:05:32  Updated version available: 1.3.3
+16:05:32  Installing calogica/dbt_expectations
+16:05:33  Installed from version 0.10.3
+16:05:33  Updated version available: 0.10.4
+16:05:33  Installing calogica/dbt_date
+16:05:33  Installed from version 0.10.1
+16:05:33  Up to date!
+16:05:33  
+16:05:33  Updates available for packages: ['dbt-labs/dbt_utils', 'calogica/dbt_expectations']                 
+Update your versions in packages.yml, then run dbt deps
+16:05:33  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageRedirectDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+16:05:38  Running with dbt=1.11.9
+16:05:38  Registered adapter: duckdb=1.10.1
+16:05:39  Unable to do partial parsing because saved manifest not found. Starting full parse.
+16:05:46  Encountered an error:
+Compilation Error in test dbt_expectations_expect_column_values_to_be_between_fact_trips_trip_duration_minutes (models\marts\schema.yml)
+  You have to provide either a min_value, max_value or both.
+  
+  > in macro expression_between (macros\schema_tests\_generalized\expression_between.sql)
+  > called by macro test_expect_column_values_to_be_between (macros\schema_tests\column_values_basic\expect_column_values_to_be_between.sql)
+  > called by test dbt_expectations_expect_column_values_to_be_between_fact_trips_trip_duration_minutes (models\marts\schema.yml)

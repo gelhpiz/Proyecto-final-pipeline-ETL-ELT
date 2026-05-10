@@ -1,0 +1,12 @@
+﻿version: 2
+
+models:
+  - name: stg_employees
+    columns:
+      - name: name
+        tests:
+          - not_null
+      - name: pay_frequency
+        tests:
+          - accepted_values:
+              values: ['SALARY', 'HOURLY']

@@ -1,0 +1,104 @@
+El archivo ya existe: bronze\nyc_taxi/yellow_tripdata/year=2024/month=01\yellow_tripdata_2024-01.parquet. Omitiendo descarga.
+17:02:47  Running with dbt=1.11.9
+17:02:48  [WARNING]: Deprecated functionality
+The `calogica/dbt_expectations` package is deprecated in favor of
+`metaplane/dbt_expectations`. Please update your `packages.yml` configuration to
+use `metaplane/dbt_expectations` instead.
+17:02:49  Installing dbt-labs/dbt_utils
+17:02:49  Installed from version 1.1.1
+17:02:49  Updated version available: 1.3.3
+17:02:49  Installing calogica/dbt_expectations
+17:02:51  Installed from version 0.10.3
+17:02:51  Updated version available: 0.10.4
+17:02:51  Installing calogica/dbt_date
+17:02:51  Installed from version 0.10.1
+17:02:51  Up to date!
+17:02:51  
+17:02:51  Updates available for packages: ['dbt-labs/dbt_utils', 'calogica/dbt_expectations']                 
+Update your versions in packages.yml, then run dbt deps
+17:02:51  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageRedirectDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+17:02:55  Running with dbt=1.11.9
+17:02:56  Registered adapter: duckdb=1.10.1
+17:02:57  Unable to do partial parsing because config vars, config profile, or config target have changed
+17:02:57  Unable to do partial parsing because profile has changed
+17:03:01  [WARNING][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'dim_employees'
+in package 'nyc_taxi' (models\marts\schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+17:03:02  Found 2 models, 1 seed, 9 data tests, 859 macros
+17:03:02  
+17:03:02  Concurrency: 4 threads (target='blue')
+17:03:02  
+17:03:02  1 of 1 START seed file dbt_blue.raw_employee_data .............................. [RUN]
+17:03:02  1 of 1 OK loaded seed file dbt_blue.raw_employee_data .......................... [INSERT 999 in 0.29s]
+17:03:02  
+17:03:02  Finished running 1 seed in 0 hours 0 minutes and 0.55 seconds (0.55s).
+17:03:02  
+17:03:02  Completed successfully
+17:03:02  
+17:03:02  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+17:03:02  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+17:03:07  Running with dbt=1.11.9
+17:03:07  Registered adapter: duckdb=1.10.1
+17:03:09  Found 2 models, 1 seed, 9 data tests, 859 macros
+17:03:09  
+17:03:09  Concurrency: 4 threads (target='blue')
+17:03:09  
+17:03:09  1 of 2 START sql table model dbt_blue.stg_employees ............................ [RUN]
+17:03:10  1 of 2 OK created sql table model dbt_blue.stg_employees ....................... [OK in 0.86s]
+17:03:10  2 of 2 START sql table model dbt_blue.dim_employees ............................ [RUN]
+17:03:11  2 of 2 OK created sql table model dbt_blue.dim_employees ....................... [OK in 0.68s]
+17:03:11  
+17:03:11  Finished running 2 table models in 0 hours 0 minutes and 1.84 seconds (1.84s).
+17:03:11  
+17:03:11  Completed successfully
+17:03:11  
+17:03:11  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+17:03:16  Running with dbt=1.11.9
+17:03:17  Registered adapter: duckdb=1.10.1
+17:03:18  Found 2 models, 1 seed, 9 data tests, 859 macros
+17:03:18  
+17:03:18  Concurrency: 4 threads (target='blue')
+17:03:18  
+17:03:18  1 of 9 START test accepted_values_dim_employees_employment_type__F__P .......... [RUN]
+17:03:18  2 of 9 START test accepted_values_stg_employees_pay_frequency__SALARY__HOURLY .. [RUN]
+17:03:18  3 of 9 START test dbt_expectations_expect_column_values_to_be_between_dim_employees_annualized_salary__500000__0  [RUN]
+17:03:18  4 of 9 START test not_null_dim_employees_department ............................ [RUN]
+17:03:18  1 of 9 PASS accepted_values_dim_employees_employment_type__F__P ................ [PASS in 0.20s]
+17:03:18  2 of 9 PASS accepted_values_stg_employees_pay_frequency__SALARY__HOURLY ........ [PASS in 0.20s]
+17:03:18  4 of 9 PASS not_null_dim_employees_department .................................. [PASS in 0.20s]
+17:03:18  3 of 9 PASS dbt_expectations_expect_column_values_to_be_between_dim_employees_annualized_salary__500000__0  [PASS in 0.21s]
+17:03:18  5 of 9 START test not_null_dim_employees_employee_key .......................... [RUN]
+17:03:18  6 of 9 START test not_null_dim_employees_employment_type ....................... [RUN]
+17:03:18  7 of 9 START test not_null_dim_employees_name .................................. [RUN]
+17:03:18  8 of 9 START test not_null_stg_employees_name .................................. [RUN]
+17:03:19  5 of 9 PASS not_null_dim_employees_employee_key ................................ [PASS in 0.19s]
+17:03:19  6 of 9 PASS not_null_dim_employees_employment_type ............................. [PASS in 0.19s]
+17:03:19  7 of 9 PASS not_null_dim_employees_name ........................................ [PASS in 0.20s]
+17:03:19  8 of 9 PASS not_null_stg_employees_name ........................................ [PASS in 0.20s]
+17:03:19  9 of 9 START test unique_dim_employees_employee_key ............................ [RUN]
+17:03:19  9 of 9 PASS unique_dim_employees_employee_key .................................. [PASS in 0.04s]
+17:03:19  
+17:03:19  Finished running 9 data tests in 0 hours 0 minutes and 0.70 seconds (0.70s).
+17:03:19  
+17:03:19  Completed successfully
+17:03:19  
+17:03:19  Done. PASS=9 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=9
+17:03:23  The YAML provided in the --args argument is not valid.
+Usage: dbt run-operation [OPTIONS] MACRO
+Try 'dbt run-operation -h' for help.
+
+Error: Invalid value for '--args': String ''{}'' is not valid YAML

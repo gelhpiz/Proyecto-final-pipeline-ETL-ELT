@@ -1,0 +1,8 @@
+dlt[duckdb]>=1.0.0
+dbt-duckdb>=1.6.0
+dbt-core>=1.6.0
+duckdb>=0.9.0
+pandas
+streamlit
+pyarrow
+requests

@@ -1,0 +1,19 @@
+﻿# Entornos virtuales
+.conda/
+venv/
+.venv/
+
+# Archivos de dbt
+dbt_packages/
+logs/
+target/
+__pycache__/
+*.pyc
+
+# Archivos de DuckDB (excepto el de salida final)
+*.duckdb
+!output/*.duckdb
+
+# Archivos temporales
+*.log
+.DS_Store

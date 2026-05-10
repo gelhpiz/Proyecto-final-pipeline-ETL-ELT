@@ -1,0 +1,13 @@
+nyc_taxi:
+  target: blue
+  outputs:
+    blue:
+      type: duckdb
+      path: ../../output/nyc_taxi.duckdb
+      schema: dbt_blue
+      threads: 4
+    green:
+      type: duckdb
+      path: ../../output/nyc_taxi.duckdb
+      schema: dbt_green
+      threads: 4

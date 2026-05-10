@@ -1,0 +1,26 @@
+﻿version: 2
+
+models:
+  - name: dim_employees
+    columns:
+      - name: employee_key
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+      - name: department
+        tests:
+          - not_null
+      - name: employment_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['F', 'P']
+      - name: annualized_salary
+        tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                max_value: 500000

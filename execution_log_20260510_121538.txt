@@ -1,0 +1,43 @@
+El archivo ya existe: bronze\nyc_taxi/yellow_tripdata/year=2024/month=01\yellow_tripdata_2024-01.parquet. Omitiendo descarga.
+16:15:42  Running with dbt=1.11.9
+16:15:43  [WARNING]: Deprecated functionality
+The `calogica/dbt_expectations` package is deprecated in favor of
+`metaplane/dbt_expectations`. Please update your `packages.yml` configuration to
+use `metaplane/dbt_expectations` instead.
+16:15:43  Installing dbt-labs/dbt_utils
+16:15:44  Installed from version 1.1.1
+16:15:44  Updated version available: 1.3.3
+16:15:44  Installing calogica/dbt_expectations
+16:15:45  Installed from version 0.10.3
+16:15:45  Updated version available: 0.10.4
+16:15:45  Installing calogica/dbt_date
+16:15:46  Installed from version 0.10.1
+16:15:46  Up to date!
+16:15:46  
+16:15:46  Updates available for packages: ['dbt-labs/dbt_utils', 'calogica/dbt_expectations']                 
+Update your versions in packages.yml, then run dbt deps
+16:15:46  [WARNING][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- PackageRedirectDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+16:15:50  Running with dbt=1.11.9
+16:15:51  Registered adapter: duckdb=1.10.1
+16:15:51  Unable to do partial parsing because saved manifest not found. Starting full parse.
+16:15:51  Encountered an error:
+Parsing Error
+  Error reading nyc_taxi: marts\schema.yml - Runtime Error
+    Syntax error near line 2
+    ------------------------------
+    1  | - name: fact_trips
+    2  |     columns:
+    3  |       - name: trip_id
+    4  |         tests: [unique, not_null]
+    5  |       - name: vendor_id
+    
+    Raw Error:
+    ------------------------------
+    mapping values are not allowed in this context
+      in "<unicode string>", line 2, column 12
